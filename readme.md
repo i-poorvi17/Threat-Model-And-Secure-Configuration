@@ -9,7 +9,7 @@ A college student portal on one rented server. Recent events: about 300 failed a
 | File | What it is |
 |---|---|
 | `diagram/` | Architecture diagram with trust boundaries and entry points |
-| `risk-register.xlsx` | 18 risks (STRIDE, likelihood x impact), top 10, hardening plan |
+| `vidyanta-risk-register.xlsx` | 15 risks (STRIDE, likelihood x impact), top 10, hardening plan |
 | `report/threat-model.md` | Scope, assets, threats, priorities |
 
 ## Method
